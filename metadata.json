@@ -1,0 +1,6 @@
+{
+  "name": "Reelax Billing Dashboard",
+  "description": "A high-fidelity, responsive billing and checkout dashboard built with React and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
